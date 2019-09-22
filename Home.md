@@ -1,5 +1,5 @@
 Welcome to the Spring wiki!
-[点击跳转](#jump)
+
 * [1.语法示例](#a123)
 
  * [1.1图片](#a1.1)
@@ -47,4 +47,3 @@ Welcome to the Spring wiki!
 <h3 id="a1.3">1.3强调</h3>
 
 
-<span id="jump">跳转到的地方</span>
